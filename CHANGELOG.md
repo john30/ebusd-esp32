@@ -1,3 +1,16 @@
+### Version 2026-12-10, reported as `1[6c0a]`
+* features:
+  * generic: enable eBUS RX glitch filter for spikes on the wire
+  * generic: enhance eBUS edge recording visualisation, decoding and analysis
+  * generic: disable WiFi power save early
+  * generic: add IO loop option and support for SPI ADC
+  * generic: add list of allowed IPs/networks
+* fixes:
+  * gneric: fix SNTP from DHCP
+* other:
+  * updated ESP-IDF to [v5.5.6 release on commit a45de8c](https://github.com/espressif/esp-idf/commit/a45de8c)
+
+
 ### Version 2026-11-09, reported as `1[6b09]`
 * features:
   * generic: add eBUS edge recording with visualisation, decoding and analysis (experimental)
