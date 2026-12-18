@@ -1,3 +1,17 @@
+### Version 2026-12-18, reported as `1[6c12]`
+* features:
+  * generic: add mini crash report
+  * generic: show Ethernet link state in UI and "ip"/"eth" commands
+  * generic: extend W5500 reset time to 0.75ms
+  * generic: add factor argument to "adc" and "isadc" commands
+  * web UI: smaller improvements
+* fixes:
+  * C5: fix PSRAM usage with Ethernet
+* other:
+  * updated ESP-IDF to [v5.5.7 release on commit 0529231](https://github.com/espressif/esp-idf/commit/0529231)
+  * updated mdns component
+
+
 ### Version 2026-12-10, reported as `1[6c0a]`
 * features:
   * generic: enable eBUS RX glitch filter for spikes on the wire
